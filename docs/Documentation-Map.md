@@ -5,9 +5,9 @@
 ## About This Document
 
 **Group:** Records
-**What it is:** The complete map of every document in this project. The first document any session (human or AI) reads to orient itself.
+**What it is:** The complete map of every document in this project. The first document to read when picking up this project.
 **What it is NOT:** The content of any document. This is the index, not the library.
-**Created by:** Claude, July 2026.
+**Created by:** Vixl Systems, July 2026.
 **Updated when:** A document is added, removed, or changes purpose.
 **Depends on:** Nothing. This is the orientation layer.
 **Feeds into:** Every working session on this project.

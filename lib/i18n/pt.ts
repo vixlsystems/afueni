@@ -28,7 +28,7 @@ export const pt: Dictionary = {
     },
     footer: {
       blurb:
-        "A AFUENI é uma empresa angolana de capacitação empresarial e desenvolvimento de talento. Ajudamos organizações a estabelecer-se, crescer e operar com sucesso em Angola — e preparamos profissionais para vencer no mercado de trabalho actual.",
+        "A AFUENI é uma empresa angolana de capacitação empresarial e desenvolvimento de talento que liga negócios, talento e oportunidade. Ajudamos organizações a estabelecer-se, crescer e operar com sucesso em Angola, preparando ao mesmo tempo profissionais com as competências e a confiança para vencer no mercado de trabalho actual.",
       company: "Empresa",
       services: "Serviços",
       contact: "Contacto",
@@ -190,14 +190,14 @@ export const pt: Dictionary = {
   about: {
     hero: {
       eyebrow: "Sobre a AFUENI",
-      title: "Onde os negócios encontram o talento.",
-      sub: "A AFUENI existe para ligar organizações, profissionais e oportunidade — e para ajudar a moldar o futuro do trabalho e dos negócios em Angola.",
+      title: "A AFUENI existe onde os negócios encontram o talento.",
+      sub: "Damos às organizações o conhecimento local, a competência em capital humano e o apoio profissional de que precisam para ter sucesso em Angola.",
     },
     why: {
       eyebrow: "Porque existe a AFUENI",
       title: "O potencial de Angola merece apoio de classe mundial.",
       p1: "Angola é um dos mercados mais promissores de África — rico em recursos, energia e, acima de tudo, pessoas. No entanto, as organizações que entram ou crescem aqui enfrentam um desafio conhecido: a complexidade local e a distância entre o talento disponível e as exigências dos negócios modernos.",
-      p2: "A AFUENI foi criada para fechar essa distância. Damos às organizações o conhecimento local, a competência em capital humano e o apoio profissional de que precisam para ter sucesso — e damos aos profissionais as competências, a confiança e o acesso de que precisam para construir carreiras com significado.",
+      p2: "A AFUENI foi criada para fechar essa distância. Damos às organizações aquilo de que precisam para se estabelecer, crescer e operar com confiança — e damos aos profissionais as competências, a confiança e o acesso de que precisam para construir carreiras com significado.",
     },
     mission: {
       label: "A Nossa Missão",

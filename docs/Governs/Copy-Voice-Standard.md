@@ -7,7 +7,7 @@
 **Group:** Governs
 **What it is:** The voice, tone and language rules that all AFUENI website copy — English and Portuguese — must follow.
 **What it is NOT:** The copy itself (source of truth: `lib/i18n/en.ts`, `lib/i18n/pt.ts`, `content/insights.ts`; status recorded in Records/Copywriting.md).
-**Created by:** Claude, July 2026, from §20 of the client blueprint.
+**Created by:** Vixl Systems, July 2026, from §20 of the client blueprint.
 **Updated when:** The client changes brand-voice direction.
 **Depends on:** Records/Project-Overview.md (brand personality).
 **Feeds into:** Every string added or rewritten anywhere on the site, including form labels and email templates.

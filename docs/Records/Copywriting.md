@@ -7,7 +7,7 @@
 **Group:** Records
 **What it is:** The state of the website's copy: where it lives, what version is in production, and the history of review rounds. Once the humanization round completes, this document records the final approved copy set.
 **What it is NOT:** The voice rules (see Governs/Copy-Voice-Standard.md).
-**Created by:** Claude, July 2026.
+**Created by:** Vixl Systems, July 2026.
 **Updated when:** Any copy round is applied to the dictionaries.
 **Depends on:** Governs/Copy-Voice-Standard.md.
 **Feeds into:** lib/i18n/en.ts, lib/i18n/pt.ts, content/insights.ts (the executable source of truth).
@@ -30,7 +30,7 @@ Copy is **never** hard-coded in components. Total inventory: **539 strings/passa
 
 | Version | Date | Status | Notes |
 | --- | --- | --- | --- |
-| v1 | 2026-07-20 | **In production** | Written by Claude from the client blueprint (§10–§17, §20). UK English; Angolan-Portuguese conventions. No invented facts. |
+| v1 | 2026-07-20 | **In production** | Written from the client blueprint (§10–§17, §20). UK English; Angolan-Portuguese conventions. No invented facts. |
 | v2 (humanization) | — | **Pending** | Owner is running v1 through an external humanization pass. Export produced via `scripts/export-copy.ts` → `_copy-review.md` (gitignored, temporary). On return, apply to dictionaries, delete the temp file, and record v2 here. |
 
 ### The Review-Round Workflow

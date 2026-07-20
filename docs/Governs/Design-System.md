@@ -7,7 +7,7 @@
 **Group:** Governs
 **What it is:** The visual rules of the AFUENI website. Every new screen, section or component must comply.
 **What it is NOT:** A record of which components currently exist (see Records/Architecture.md for the inventory).
-**Created by:** Claude, July 2026, during the modern redesign of the original Figma concept.
+**Created by:** Vixl Systems, July 2026, during the modern redesign of the original Figma concept.
 **Updated when:** A deliberate design-direction change is approved. Never edited to excuse a one-off deviation.
 **Depends on:** The client blueprint's design direction (minimal, executive, luxury, elegant, timeless).
 **Feeds into:** All UI work. Tokens are implemented in `app/globals.css` (`@theme`).

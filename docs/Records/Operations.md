@@ -7,7 +7,7 @@
 **Group:** Records
 **What it is:** Everything operational: hosting, environment variables, email service, the domain runbook (Squarespace → Vercel) and the launch checklist.
 **What it is NOT:** Application architecture (see Architecture.md).
-**Created by:** Claude, July 2026.
+**Created by:** Vixl Systems, July 2026.
 **Updated when:** Hosting, env vars, email or domain state changes.
 **Depends on:** Architecture.md.
 **Feeds into:** Deployments and the launch.

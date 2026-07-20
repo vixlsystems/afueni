@@ -22,5 +22,4 @@ npm-debug.log*
 # local working files (not part of the deliverable)
 /figma-design/
 /_client-specs.md
-/.claude/
 /_copy-review.md

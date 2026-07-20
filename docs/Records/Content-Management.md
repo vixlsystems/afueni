@@ -7,7 +7,7 @@
 **Group:** Records
 **What it is:** The how-to for changing site content: articles, programmes, services, industries, copy and contact details.
 **What it is NOT:** Voice rules (Governs/Copy-Voice-Standard.md) or architecture rationale (Architecture.md).
-**Created by:** Claude, July 2026.
+**Created by:** Vixl Systems, July 2026.
 **Updated when:** A content workflow changes.
 **Depends on:** Architecture.md.
 **Feeds into:** Day-to-day content edits.

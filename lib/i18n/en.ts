@@ -26,7 +26,7 @@ export const en = {
     },
     footer: {
       blurb:
-        "AFUENI is an Angolan business enablement and workforce development company. We help organisations establish, grow and operate successfully in Angola — and prepare professionals to succeed in today's workforce.",
+        "AFUENI is an Angolan business enablement and workforce development company connecting businesses, talent and opportunity. We help organisations establish, grow and operate successfully in Angola, while preparing professionals with the skills and confidence to succeed in today's workforce.",
       company: "Company",
       services: "Services",
       contact: "Contact",
@@ -188,14 +188,14 @@ export const en = {
   about: {
     hero: {
       eyebrow: "About AFUENI",
-      title: "Where business meets talent.",
-      sub: "AFUENI exists to connect organisations, professionals and opportunity — and to help shape the future of work and business in Angola.",
+      title: "AFUENI exists where business meets talent.",
+      sub: "We provide the local knowledge, workforce expertise and professional support organisations need to succeed in Angola.",
     },
     why: {
       eyebrow: "Why AFUENI exists",
       title: "Angola's potential deserves world-class support.",
       p1: "Angola is one of Africa's most promising markets — rich in resources, energy and above all, people. Yet organisations entering or growing here face a familiar challenge: local complexity, and the gap between available talent and the demands of modern business.",
-      p2: "AFUENI was created to close that gap. We give organisations the local knowledge, workforce expertise and professional support they need to succeed — and we give professionals the skills, confidence and access they need to build meaningful careers.",
+      p2: "AFUENI was created to close that gap. We give organisations what they need to establish, grow and operate with confidence — and we give professionals the skills, confidence and access they need to build meaningful careers.",
     },
     mission: {
       label: "Our Mission",

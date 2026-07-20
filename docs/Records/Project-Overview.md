@@ -7,7 +7,7 @@
 **Group:** Records
 **What it is:** The definitive description of what this project is: the client, the site's purpose, audiences, structure and success criteria. Distilled from the client's brand blueprint (v1.0).
 **What it is NOT:** Technical documentation (see Architecture.md) or design rules (see Governs/Design-System.md).
-**Created by:** Claude, July 2026.
+**Created by:** Vixl Systems, July 2026.
 **Updated when:** Scope, goals or client requirements change.
 **Depends on:** The client's brand blueprint document.
 **Feeds into:** Every design, copy and feature decision.

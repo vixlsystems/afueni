@@ -7,7 +7,7 @@
 **Group:** Records
 **What it is:** How the AFUENI website is actually built: stack, structure, routing, i18n, forms and email flow.
 **What it is NOT:** Deployment/hosting procedure (see Operations.md) or design rules (see Governs/Design-System.md).
-**Created by:** Claude, July 2026.
+**Created by:** Vixl Systems, July 2026.
 **Updated when:** Structure, dependencies or data flow change.
 **Depends on:** Records/Project-Overview.md.
 **Feeds into:** All engineering work; Content-Management.md.
