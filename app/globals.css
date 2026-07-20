@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  /* Brand palette — AFUENI blueprint */
+  --color-forest: #0e2e20; /* Deep Forest Green */
+  --color-forest-2: #164231; /* lifted forest for hovers / surfaces */
+  --color-forest-3: #0a2318; /* deepest, for gradients */
+  --color-ivory: #f3eee3; /* Warm Ivory */
+  --color-cream: #faf8f2; /* soft warm white */
+  --color-paper: #fcfbf8; /* Soft White background */
+  --color-ink: #1a1c1a; /* Charcoal text */
+  --color-mist: #6d7069; /* muted text on light */
+  --color-gold: #c2a14d; /* Metallic Gold — highlights & CTAs only */
+  --color-gold-2: #a8863a; /* deeper gold for hover / small text on light */
+  --color-line: rgba(14, 46, 32, 0.12);
+  --color-line-dark: rgba(243, 238, 227, 0.14);
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  scroll-behavior: smooth;
+}
+
+html {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "cv11", "ss01";
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-forest);
+  color: var(--color-cream);
+}
+
+/* Display serif defaults */
+.font-serif {
+  font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 0;
+  letter-spacing: -0.01em;
+}
+
+/* Hairline keyline utility */
+.keyline {
+  border-color: var(--color-line);
+}
+
+/* Underline slide for nav links */
+.link-underline {
+  position: relative;
+}
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.45s var(--ease-out-expo);
+}
+.link-underline:hover::after,
+.link-underline[data-active="true"]::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Soft image treatment */
+.img-tint::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(10, 35, 24, 0.55),
+    rgba(10, 35, 24, 0.08) 55%,
+    transparent
+  );
+  pointer-events: none;
+}
+
+/* Reduced motion: kill all transitions/animations */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
