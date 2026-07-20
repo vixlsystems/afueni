@@ -63,6 +63,10 @@ Pill (`rounded-full`) for buttons and tags; `rounded-2xl`/`rounded-3xl` for card
 
 Authentic business/African-context photography only — no cheesy stock. Dark-ground images get forest tint overlays (`.img-tint`, or explicit gradient overlays) for cohesion and text contrast. Current Unsplash images are **placeholders** pending client photography (see Records/Operations.md launch checklist).
 
+**Location rule (mandatory).** AFUENI is an Angolan company selling Angolan market knowledge — imagery must never show an identifiable non-Angolan landmark or skyline. Every candidate image must be **viewed before use**, not selected from its caption: Unsplash alt text is unreliable and has twice supplied Toronto skylines (the CN Tower and the TD Centre towers) for slots labelled "Luanda". Acceptable options are, in order of preference: (1) verified Angolan imagery, (2) location-neutral framing — interiors, close crops, people, industrial detail. Generic foreign downtowns are not acceptable filler. People shown should reflect the Angolan/African professional context the client asked for.
+
+**Contrast rule for text over photography.** Swapping a hero image changes text legibility. After any change, re-verify text contrast over the new image rather than assuming the overlay still covers it — the daylight Luanda hero required the gradient mid-stop to move from 45% to 75% to keep the gold eyebrow at WCAG AA (4.5:1); the headline and sub-copy sit comfortably above 9:1.
+
 ### Accessibility Baseline
 
 Semantic landmarks per page; single `h1`; labelled form fields; visible focus states (forest ring); WCAG-AA contrast (this is why `gold-2` exists); alt text on all meaningful images.

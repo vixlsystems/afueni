@@ -45,14 +45,16 @@ export default async function HomePage({ params }: { params: Params }) {
       {/* ── Hero ─────────────────────────────────────────────── */}
       <section className="relative flex min-h-svh items-end overflow-hidden bg-forest-3">
         <Image
-          src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=2000&q=80&auto=format&fit=crop"
-          alt="Luanda business district at dusk"
+          src="https://images.unsplash.com/photo-1743172086091-b95acd708315?w=2000&q=80&auto=format&fit=crop"
+          alt="Luanda's Avenida Marginal along the bay"
           fill
           priority
           sizes="100vw"
           className="object-cover opacity-[0.38]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-forest-3 via-forest-3/45 to-forest-3/20" />
+        {/* Mid-stop is weighted for legibility: the Luanda daylight photo is far
+            brighter than a night skyline, so text needs more ground beneath it. */}
+        <div className="absolute inset-0 bg-gradient-to-t from-forest-3 via-forest-3/75 to-forest-3/25" />
 
         <Container className="relative pb-24 pt-44 lg:pb-32">
           <Entrance>
@@ -103,15 +105,15 @@ export default async function HomePage({ params }: { params: Params }) {
                 data: t.serve.business,
                 icon: Building2,
                 href: `/${locale}/solutions`,
-                img: "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=1200&q=80&auto=format&fit=crop",
-                alt: "Corporate headquarters",
+                img: "https://images.unsplash.com/photo-1743172140481-5c7044dd23d6?w=1200&q=80&auto=format&fit=crop",
+                alt: "Luanda city skyline",
               },
               {
                 data: t.serve.professionals,
                 icon: Users,
                 href: `/${locale}/careers`,
-                img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80&auto=format&fit=crop",
-                alt: "Young professionals collaborating",
+                img: "https://images.unsplash.com/photo-1573164574397-dd250bc8a598?w=1200&q=80&auto=format&fit=crop",
+                alt: "Professionals meeting in a modern office",
               },
             ].map(({ data, icon: Icon, href, img, alt }, i) => (
               <Reveal key={data.title} delay={i * 0.1}>

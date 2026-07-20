@@ -95,8 +95,8 @@ export const articles: Article[] = [
     date: "2026-05-14",
     minutes: 7,
     image:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80&auto=format&fit=crop",
-    imageAlt: "Modern corporate building facade",
+      "https://images.unsplash.com/photo-1676379631346-6688e1408dcf?w=1200&q=80&auto=format&fit=crop",
+    imageAlt: "Modern office tower in central Luanda",
     content: {
       en: {
         title: "Entering the Angolan Market: A Practical Guide",
