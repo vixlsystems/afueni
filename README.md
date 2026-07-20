@@ -20,6 +20,10 @@ Portuguese `/pt`), deployed on **Vercel**.
 There is **no database** — every interaction (business enquiry, recruitment request, training
 enquiry, talent registration with CV attachment) is delivered by email.
 
+**Full documentation lives in [`docs/`](docs/Documentation-Map.md)** — start with the
+Documentation-Map, which indexes the design system, copy standards, architecture, operations
+(deployment / env / domain runbook) and content-management guides.
+
 ## Local development
 
 ```bash

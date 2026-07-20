@@ -38,7 +38,7 @@ export const en = {
     form: {
       required: "This field is required.",
       invalidEmail: "Please enter a valid email address.",
-      submit: "Send message",
+      submit: "Send",
       submitting: "Sending…",
       success: "Thank you. Your message has been received — we will respond within one business day.",
       error: "Something went wrong. Please try again, or email us directly.",

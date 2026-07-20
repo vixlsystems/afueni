@@ -1,12 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { defaultLocale, locales } from "@/lib/i18n/config";
 
-function detectLocale(request: NextRequest): string {
-  const header = request.headers.get("accept-language") ?? "";
-  if (/^pt|,\s*pt/i.test(header)) return "pt";
-  return defaultLocale;
-}
-
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
@@ -15,9 +9,10 @@ export function middleware(request: NextRequest) {
   );
   if (hasLocale) return NextResponse.next();
 
-  const locale = detectLocale(request);
+  // English is the site default; Portuguese is reached via the language
+  // switcher (or a direct /pt link), never by browser-language detection.
   const url = request.nextUrl.clone();
-  url.pathname = `/${locale}${pathname === "/" ? "" : pathname}`;
+  url.pathname = `/${defaultLocale}${pathname === "/" ? "" : pathname}`;
   return NextResponse.redirect(url);
 }
 

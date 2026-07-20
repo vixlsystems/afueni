@@ -40,7 +40,7 @@ export const pt: Dictionary = {
     form: {
       required: "Este campo é obrigatório.",
       invalidEmail: "Introduza um endereço de email válido.",
-      submit: "Enviar mensagem",
+      submit: "Enviar",
       submitting: "A enviar…",
       success: "Obrigado. A sua mensagem foi recebida — responderemos no prazo de um dia útil.",
       error: "Ocorreu um erro. Tente novamente ou contacte-nos directamente por email.",
