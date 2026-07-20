@@ -57,7 +57,7 @@ Notes: use the exact record values Vercel displays (don't copy from tutorials �
 - [x] Production build passing; all routes SSG in both locales
 - [x] Vercel project deployed from `main`
 - [x] `RESEND_API_KEY` + keys set in Vercel (developer's Resend account, 2026-07-20)
-- [ ] Copy humanization round applied (see Records/Copywriting.md)
+- [x] Brand-positioning copy pass applied (see Records/Copywriting.md)
 - [ ] Client's WhatsApp number → `lib/site.ts`
 - [ ] Confirm destination inbox → `CONTACT_TO_EMAIL`
 - [ ] Leadership bios + photos → About page

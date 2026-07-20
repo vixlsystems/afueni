@@ -30,8 +30,10 @@ Copy is **never** hard-coded in components. Total inventory: **539 strings/passa
 
 | Version | Date | Status | Notes |
 | --- | --- | --- | --- |
-| v1 | 2026-07-20 | **In production** | Written from the client blueprint (§10–§17, §20). UK English; Angolan-Portuguese conventions. No invented facts. |
-| v2 (humanization) | — | **Pending** | Owner is running v1 through an external humanization pass. Export produced via `scripts/export-copy.ts` → `_copy-review.md` (gitignored, temporary). On return, apply to dictionaries, delete the temp file, and record v2 here. |
+| v1 | 2026-07-20 | Superseded | Written from the client blueprint (§10–§17, §20). UK English; Angolan-Portuguese conventions. No invented facts. |
+| v1.1 | 2026-07-20 | **In production** | Brand-positioning pass: footer blurb and About hero now carry the client's own §1 Brand Statement and Positioning Statement (their explicit language, lightly polished) rather than paraphrases. `about.why.p2` reworded to avoid echoing the restored hero copy. Portuguese mirrored. |
+
+A full external "humanization" rewrite was considered and **abandoned** — copy is refined instead through targeted, owner-specified changes applied directly to the dictionaries. The bulk export tooling below remains available if a full round is ever wanted again.
 
 ### The Review-Round Workflow
 
