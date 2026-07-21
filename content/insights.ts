@@ -29,8 +29,8 @@ export const articles: Article[] = [
     date: "2026-06-10",
     minutes: 6,
     image:
-      "https://images.unsplash.com/photo-1573497491208-6b1acb260507?w=1200&q=80&auto=format&fit=crop",
-    imageAlt: "Professional working in a modern office",
+      "/images/workforce.jpg",
+    imageAlt: "Professionals gathered around a boardroom table",
     content: {
       en: {
         title: "The Future of Work in Angola",
@@ -95,8 +95,8 @@ export const articles: Article[] = [
     date: "2026-05-14",
     minutes: 7,
     image:
-      "https://images.unsplash.com/photo-1676379631346-6688e1408dcf?w=1200&q=80&auto=format&fit=crop",
-    imageAlt: "Modern office tower in central Luanda",
+      "/images/market-entry.jpg",
+    imageAlt: "Aerial view of Luanda bay and the city's business district",
     content: {
       en: {
         title: "Entering the Angolan Market: A Practical Guide",
@@ -169,8 +169,8 @@ export const articles: Article[] = [
     date: "2026-04-08",
     minutes: 5,
     image:
-      "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200&q=80&auto=format&fit=crop",
-    imageAlt: "Handshake at a professional meeting",
+      "/images/hiring.jpg",
+    imageAlt: "Two professionals shaking hands after a meeting",
     content: {
       en: {
         title: "Hiring Well in Angola: Best Practices for Employers",

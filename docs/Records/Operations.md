@@ -61,7 +61,7 @@ Notes: use the exact record values Vercel displays (don't copy from tutorials �
 - [ ] Client's WhatsApp number → `lib/site.ts`
 - [ ] Confirm destination inbox → `CONTACT_TO_EMAIL`
 - [ ] Leadership bios + photos → About page
-- [~] Client photography: homepage hero + both Who-We-Serve panels supplied (`public/images/`). Still placeholder: Insights article thumbnails, interior-page heroes
+- [~] Client photography: homepage hero, both Who-We-Serve panels, and 3 of 4 Insights articles supplied (`public/images/`). Still placeholder: 6 interior-page heroes, FILDA article thumbnail
 - [ ] Point afueni.com at Vercel (runbook above) — **last step**, pending client/Squarespace access
 - [ ] Verify afueni.com in Resend; set `EMAIL_FROM`
 - [ ] Post-launch smoke test: submit each of the 4 forms on production, confirm delivery
