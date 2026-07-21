@@ -27,8 +27,8 @@ export default async function AboutPage({ params }: { params: Params }) {
         eyebrow={t.hero.eyebrow}
         title={t.hero.title}
         sub={t.hero.sub}
-        image="https://images.unsplash.com/photo-1497366216548-37526070297c?w=2000&q=80&auto=format&fit=crop"
-        imageAlt="Elegant modern office interior"
+        image="/images/about-banner.jpg"
+        imageAlt="A team collaborating around a table"
       />
 
       {/* Why AFUENI exists */}

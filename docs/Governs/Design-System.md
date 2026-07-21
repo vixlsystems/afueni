@@ -63,9 +63,11 @@ Pill (`rounded-full`) for buttons and tags; `rounded-2xl`/`rounded-3xl` for card
 
 Authentic business/African-context photography only — no cheesy stock. Dark-ground images get forest tint overlays (`.img-tint`, or explicit gradient overlays) for cohesion and text contrast.
 
-**Client-supplied photography** lives in `public/images/` and is referenced by path (`/images/…`). It currently covers the homepage hero (Luanda bay at dusk), both Who-We-Serve panels, and three of the four Insights articles (market entry, hiring, workforce). Remaining Unsplash images — the six interior-page heroes and the FILDA article thumbnail — are still **placeholders** pending client photography (see Records/Operations.md launch checklist).
+**Client-supplied photography** lives in `public/images/` and is referenced by path (`/images/…`). It currently covers the homepage hero (Luanda bay at dusk), both Who-We-Serve panels, all four Insights articles, and the About and Careers page banners. Four Unsplash **placeholders** remain: the Solutions, Industries and Academy banners, and the About mid-page photo (see Records/Operations.md launch checklist).
 
-Article images do double duty: a 16:10 card thumbnail and a full-bleed article hero. The hero renders at `0.18` opacity, which is low enough that even a pure-white source keeps the gold category label at 4.59:1 — so article imagery needs no per-image contrast tuning, unlike the homepage hero.
+Article images do double duty: a 16:10 card thumbnail and a full-bleed article hero, both read from the single `image` field in `content/insights.ts`.
+
+Interior banners (`PageHero`, `0.16` opacity) and article heroes (`0.18`) are both dark enough that even a pure-white source holds the gold eyebrow at 4.59–4.82:1 and the headline above 10:1. So only the homepage hero — which runs its image far brighter, at 0.28–0.45 — needs per-image contrast tuning.
 
 **Location rule (mandatory).** AFUENI is an Angolan company selling Angolan market knowledge — imagery must never show an identifiable non-Angolan landmark or skyline. Every candidate image must be **viewed before use**, not selected from its caption: Unsplash alt text is unreliable and has twice supplied Toronto skylines (the CN Tower and the TD Centre towers) for slots labelled "Luanda". Acceptable options are, in order of preference: (1) verified Angolan imagery, (2) location-neutral framing — interiors, close crops, people, industrial detail. Generic foreign downtowns are not acceptable filler. People shown should reflect the Angolan/African professional context the client asked for.
 

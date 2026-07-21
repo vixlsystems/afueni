@@ -26,8 +26,8 @@ export default async function CareersPage({ params }: { params: Params }) {
         eyebrow={t.hero.eyebrow}
         title={t.hero.title}
         sub={t.hero.sub}
-        image="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=2000&q=80&auto=format&fit=crop"
-        imageAlt="Confident young professionals"
+        image="/images/careers-banner.jpg"
+        imageAlt="A professional smiling during a team meeting"
       />
 
       {/* Candidate journey */}

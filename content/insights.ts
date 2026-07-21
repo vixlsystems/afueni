@@ -235,8 +235,8 @@ export const articles: Article[] = [
     date: "2026-03-12",
     minutes: 5,
     image:
-      "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80&auto=format&fit=crop",
-    imageAlt: "Large professional conference hall",
+      "/images/angola-trade.jpg",
+    imageAlt: "Delegates applauding during a conference session",
     content: {
       en: {
         title: "Making the Most of FILDA and Angola's Trade Fairs",
