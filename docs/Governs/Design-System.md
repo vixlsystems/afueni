@@ -63,7 +63,9 @@ Pill (`rounded-full`) for buttons and tags; `rounded-2xl`/`rounded-3xl` for card
 
 Authentic business/African-context photography only — no cheesy stock. Dark-ground images get forest tint overlays (`.img-tint`, or explicit gradient overlays) for cohesion and text contrast.
 
-**Client-supplied photography** lives in `public/images/` and is referenced by path (`/images/…`). It currently covers the homepage hero (Luanda bay at dusk), both Who-We-Serve panels, all four Insights articles, and the About and Careers page banners. Four Unsplash **placeholders** remain: the Solutions, Industries and Academy banners, and the About mid-page photo (see Records/Operations.md launch checklist).
+**Client-supplied photography** lives in `public/images/` and is referenced by path (`/images/…`). It currently covers the homepage hero (Luanda bay at dusk), both Who-We-Serve panels, all four Insights articles, and the About, Careers, Academy, Industries and Insights banners. Two Unsplash **placeholders** remain: the Solutions banner and the About mid-page photo (see Records/Operations.md launch checklist).
+
+When replacing a client image with a *different* photograph, give the file a new name rather than overwriting in place — Vercel's image optimizer caches by source URL, so a same-named replacement can serve the stale version to returning visitors.
 
 Article images do double duty: a 16:10 card thumbnail and a full-bleed article hero, both read from the single `image` field in `content/insights.ts`.
 

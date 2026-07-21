@@ -33,7 +33,13 @@ export default async function InsightsPage({ params }: { params: Params }) {
 
   return (
     <>
-      <PageHero eyebrow={t.hero.eyebrow} title={t.hero.title} sub={t.hero.sub} />
+      <PageHero
+        eyebrow={t.hero.eyebrow}
+        title={t.hero.title}
+        sub={t.hero.sub}
+        image="/images/insights-banner.jpg"
+        imageAlt="Colleagues reviewing reports and charts together"
+      />
 
       <section className="bg-paper py-20 lg:py-28">
         <Container>

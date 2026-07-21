@@ -50,8 +50,8 @@ export default async function IndustriesPage({ params }: { params: Params }) {
         eyebrow={t.hero.eyebrow}
         title={t.hero.title}
         sub={t.hero.sub}
-        image="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=2000&q=80&auto=format&fit=crop"
-        imageAlt="Industrial energy facility"
+        image="/images/industries-banner.jpg"
+        imageAlt="Construction workers on an active building site"
       />
 
       <section className="bg-paper py-20 lg:py-28">

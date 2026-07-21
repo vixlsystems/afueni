@@ -28,8 +28,8 @@ export default async function AcademyPage({ params }: { params: Params }) {
         eyebrow={t.hero.eyebrow}
         title={t.hero.title}
         sub={t.hero.sub}
-        image="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=2000&q=80&auto=format&fit=crop"
-        imageAlt="Professional training session in progress"
+        image="/images/academy-banner.jpg"
+        imageAlt="A student smiling during a classroom session"
       />
 
       {/* Intro */}
