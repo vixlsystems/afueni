@@ -91,8 +91,8 @@ export default async function AboutPage({ params }: { params: Params }) {
             <Reveal className="relative overflow-hidden rounded-3xl lg:col-span-5" >
               <div className="relative" style={{ aspectRatio: "4/5" }}>
                 <Image
-                  src="https://images.unsplash.com/photo-1573164574572-cb89e39749b4?w=1200&q=80&auto=format&fit=crop"
-                  alt="Professional consultation in progress"
+                  src="/images/our-approach.jpg"
+                  alt="A professional presenting performance data to colleagues"
                   fill
                   sizes="(min-width: 1024px) 40vw, 100vw"
                   className="object-cover"
