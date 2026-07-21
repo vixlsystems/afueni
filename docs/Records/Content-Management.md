@@ -49,4 +49,4 @@ Use the export/apply workflow in Records/Copywriting.md (`scripts/export-copy.ts
 
 ### Swap Placeholder Imagery
 
-Images are referenced by URL in page components (Unsplash placeholders today). For client photography: put files in `public/images/`, reference as `/images/...`, and remove the Unsplash `remotePatterns` entry from `next.config.ts` once no Unsplash URLs remain.
+Client-supplied photography goes in `public/images/` and is referenced as `/images/name.jpg`; remaining placeholders are Unsplash URLs in the page components and `content/insights.ts`. Downscale very large source files before committing (~2400px wide is ample — the panels never render wider than that at 2x). Once no Unsplash URLs remain, drop the `remotePatterns` entry from `next.config.ts`. After replacing any image that sits behind text, re-check contrast per Governs/Design-System.md.

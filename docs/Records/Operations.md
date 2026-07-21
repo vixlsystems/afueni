@@ -61,7 +61,7 @@ Notes: use the exact record values Vercel displays (don't copy from tutorials �
 - [ ] Client's WhatsApp number → `lib/site.ts`
 - [ ] Confirm destination inbox → `CONTACT_TO_EMAIL`
 - [ ] Leadership bios + photos → About page
-- [ ] Client photography / hero video replaces Unsplash placeholders
+- [~] Client photography: homepage hero + both Who-We-Serve panels supplied (`public/images/`). Still placeholder: Insights article thumbnails, interior-page heroes
 - [ ] Point afueni.com at Vercel (runbook above) — **last step**, pending client/Squarespace access
 - [ ] Verify afueni.com in Resend; set `EMAIL_FROM`
 - [ ] Post-launch smoke test: submit each of the 4 forms on production, confirm delivery

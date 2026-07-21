@@ -61,11 +61,22 @@ Pill (`rounded-full`) for buttons and tags; `rounded-2xl`/`rounded-3xl` for card
 
 ### Imagery
 
-Authentic business/African-context photography only — no cheesy stock. Dark-ground images get forest tint overlays (`.img-tint`, or explicit gradient overlays) for cohesion and text contrast. Current Unsplash images are **placeholders** pending client photography (see Records/Operations.md launch checklist).
+Authentic business/African-context photography only — no cheesy stock. Dark-ground images get forest tint overlays (`.img-tint`, or explicit gradient overlays) for cohesion and text contrast.
+
+**Client-supplied photography** lives in `public/images/` and is referenced by path (`/images/…`). It currently covers the homepage hero (Luanda bay at dusk) and both Who-We-Serve panels. Remaining Unsplash images — the Insights article thumbnails and the interior-page heroes — are still **placeholders** pending client photography (see Records/Operations.md launch checklist).
 
 **Location rule (mandatory).** AFUENI is an Angolan company selling Angolan market knowledge — imagery must never show an identifiable non-Angolan landmark or skyline. Every candidate image must be **viewed before use**, not selected from its caption: Unsplash alt text is unreliable and has twice supplied Toronto skylines (the CN Tower and the TD Centre towers) for slots labelled "Luanda". Acceptable options are, in order of preference: (1) verified Angolan imagery, (2) location-neutral framing — interiors, close crops, people, industrial detail. Generic foreign downtowns are not acceptable filler. People shown should reflect the Angolan/African professional context the client asked for.
 
-**Contrast rule for text over photography.** Swapping a hero image changes text legibility. After any change, re-verify text contrast over the new image rather than assuming the overlay still covers it — the daylight Luanda hero required the gradient mid-stop to move from 45% to 75% to keep the gold eyebrow at WCAG AA (4.5:1); the headline and sub-copy sit comfortably above 9:1.
+**Contrast rule for text over photography.** Swapping a hero image changes text legibility, and the small gold eyebrow — not the headline — is always the binding constraint, because at ~11px bold it needs the full 4.5:1 rather than the 3:1 large-text allowance. Re-verify after any photo change rather than assuming the overlay still covers it.
+
+The current hero is treated per-breakpoint, because a single global dimming would have flattened the client's photograph:
+
+| | Image opacity | Vertical mid-stop | Left scrim | Gold eyebrow |
+| --- | --- | --- | --- | --- |
+| `lg+` | 0.45 | 55% | 85% → 0 at 62% width | 5.64:1 |
+| below `lg` | 0.28 | 80% | none | 4.65:1 |
+
+The left scrim exists so the bay stays visible on the right at desktop widths. It is dropped below `lg` because the copy spans the viewport there; instead the image is dimmed, since the tall crop lands on the brightest lit buildings and the stacked copy sits around 30% from the top, where the vertical gradient is weakest. Headline and sub-copy sit above 8:1 at both breakpoints.
 
 ### Accessibility Baseline
 
