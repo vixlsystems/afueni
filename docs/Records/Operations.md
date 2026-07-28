@@ -18,8 +18,10 @@
 
 ### Hosting
 
-- **Vercel**, project imported from `github.com/vixlsystems/afueni`, framework preset **Next.js**, root directory `./`. Every push to `main` auto-deploys production; other branches get preview URLs.
+- **Vercel**, project imported from `github.com/afueni/afueni`, framework preset **Next.js**, root directory `./`. Every push to `main` auto-deploys production; other branches get preview URLs.
 - No other infrastructure exists. The only external service is Resend.
+
+> **Handover in progress (July 2026).** The project is moving from agency-owned to client-owned infrastructure: GitHub `afueni/afueni`, a new client-owned Vercel project, and a client-owned Resend account. See the *Handover Runbook* below for the migration state and steps.
 
 ### Environment Variables
 
@@ -35,9 +37,11 @@ Set in **Vercel → Project → Settings → Environment Variables** (this is th
 
 ### Email (Resend)
 
-- Currently on the **developer's own Resend account** (decision pending: keep, or move to a client-owned account — moving is just swapping `RESEND_API_KEY` in Vercel).
+- Target state: a **client-owned Resend account** (under the client's email; the client creates the API key). The old agency Resend account is decommissioned after cutover.
 - Free tier: 3,000 emails/month — ample for lead-gen volume.
-- After the domain is live: verify `afueni.com` in Resend (Domains → Add Domain → add the DKIM/SPF DNS records it lists) and set `EMAIL_FROM`. If the Resend account changes hands, domain verification must be redone in the new account.
+- Form submissions are delivered to **`info@afueni.com`** (`CONTACT_TO_EMAIL`). That mailbox must exist and be monitored — it receives every enquiry.
+- After the domain is live: verify `afueni.com` in the client's Resend (Domains → Add Domain → add the DKIM/SPF DNS records it lists) and set `EMAIL_FROM` to `AFUENI Website <noreply@afueni.com>`. Until then, leave `EMAIL_FROM` unset so the Resend onboarding sender is used and forms still work.
+- Resend verifies per-account: because the account is changing hands, `afueni.com` must be verified fresh in the client account — a prior verification on the agency account does not carry over.
 
 ### Domain Runbook — afueni.com (registered at Squarespace, client-owned)
 
@@ -52,14 +56,24 @@ Connecting the domain **requires changing DNS at Squarespace once** — there is
 
 Notes: use the exact record values Vercel displays (don't copy from tutorials — Vercel's IPs have changed over the years). Nothing about this requires transferring the domain away from Squarespace, and registration/renewal billing stays with the client.
 
+### Handover Runbook — agency → client (in progress, July 2026)
+
+Moving the whole stack to client-owned infrastructure. Decisions taken: **fresh push** to a new repo (agency `vixlsystems/afueni` kept as backup, deleted after handover); **immediate cutover** rather than parallel soak (minimum safe order still applies — a project must exist and be Resend-keyed before DNS points at it).
+
+1. **GitHub** — client creates empty `afueni/afueni`, adds `vixlsystems` (Write). Agency pushes the clean, `vixlsystems`-authored history (no AI attribution) and updates repo-URL references in docs. Agency access is removed after handover completes.
+2. **Vercel (client account)** — Add New → Project → import `afueni/afueni`, preset Next.js, root `./`. Set env: `RESEND_API_KEY`, `CONTACT_TO_EMAIL=info@afueni.com`. Deploy; test all routes + all 4 forms on the `*.vercel.app` URL.
+3. **Resend (client account)** — client creates account + API key (paste into Vercel). Add domain `afueni.com`; hold the DKIM/SPF records for step 4.
+4. **Domain (Squarespace → client Vercel)** — add `afueni.com` in client Vercel; apply its nameservers (or A/CNAME) at Squarespace; add Resend's DKIM/SPF records; verify in Resend; set `EMAIL_FROM=AFUENI Website <noreply@afueni.com>`.
+5. **Decommission agency stack** — remove `afueni.com` from the agency Vercel project, delete/pause it, revoke the agency Resend key, delete the backup GitHub repo.
+
 ### Launch Checklist
 
 - [x] Production build passing; all routes SSG in both locales
 - [x] Vercel project deployed from `main`
-- [x] `RESEND_API_KEY` + keys set in Vercel (developer's Resend account, 2026-07-20)
 - [x] Brand-positioning copy pass applied (see Records/Copywriting.md)
+- [x] Destination inbox confirmed: `info@afueni.com` (`CONTACT_TO_EMAIL`)
+- [ ] **Handover** — client GitHub / Vercel / Resend stood up per the Handover Runbook above
 - [ ] Client's WhatsApp number → `lib/site.ts`
-- [ ] Confirm destination inbox → `CONTACT_TO_EMAIL`
 - [ ] Leadership bios + photos → About page
 - [~] Client photography: homepage hero, both Who-We-Serve panels, all 4 Insights articles, the About/Careers/Academy/Industries/Insights banners, and the About mid-page photo supplied (`public/images/`). Still placeholder: Solutions banner only — after which `remotePatterns` can be dropped from `next.config.ts`
 - [ ] Point afueni.com at Vercel (runbook above) — **last step**, pending client/Squarespace access
